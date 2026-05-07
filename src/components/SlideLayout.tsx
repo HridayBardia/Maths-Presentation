@@ -1,8 +1,6 @@
 import React from 'react';
 import { SlideData } from '../data/slides';
 import { Visual3D } from './Visual3D';
-import { ExampleCard } from './ExampleCard';
-import { SpeakerNote } from './SpeakerNote';
 
 interface SlideLayoutProps {
   slide: SlideData;
@@ -22,7 +20,7 @@ export const SlideLayout: React.FC<SlideLayoutProps> = ({ slide }) => (
     </div>
 
     {/* MIDDLE SECTION: SPLIT GRID */}
-    <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-8 min-h-0">
+    <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center min-h-0 pb-12">
        <div className="space-y-6 overflow-y-auto pr-4 scrollbar-hide">
           <div className="space-y-4">
              {slide.teachingPoints.map((point, i) => (
@@ -39,10 +37,5 @@ export const SlideLayout: React.FC<SlideLayoutProps> = ({ slide }) => (
        </div>
     </div>
 
-    {/* BOTTOM SECTION: CONTEXT CARDS */}
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 h-40 flex-shrink-0 mb-4">
-       <ExampleCard example={slide.example} />
-       <SpeakerNote note={slide.speakerNote} />
-    </div>
   </div>
 );
