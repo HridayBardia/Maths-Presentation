@@ -81,11 +81,11 @@ export const Visual3D: React.FC<Visual3DProps> = ({ type }) => {
     case 'point-interval-panels':
       return (
         <div className={containerClass + " flex-col gap-8"}>
-           <div className="w-64 p-6 glass-card bg-blue-600/10 border border-blue-500/30 rounded-2xl text-center shadow-3xl rotate-x-20">
-              <div className="w-3 h-3 bg-blue-400 rounded-full mx-auto mb-3 shadow-[0_0_15px_rgba(96,165,250,1)] animate-pulse"></div>
-              <div className="text-xl font-black text-white">POINT: 72.0</div>
-           </div>
-           <div className="w-80 p-6 glass-card bg-white/5 border border-white/10 rounded-2xl text-center shadow-3xl rotate-x-20">
+            <div className="w-full max-w-[256px] p-4 md:p-6 glass-card bg-blue-600/10 border border-blue-500/30 rounded-2xl text-center shadow-3xl rotate-x-20">
+               <div className="w-3 h-3 bg-blue-400 rounded-full mx-auto mb-3 shadow-[0_0_15px_rgba(96,165,250,1)] animate-pulse"></div>
+               <div className="text-lg md:text-xl font-black text-white">POINT: 72.0</div>
+            </div>
+            <div className="w-full max-w-[320px] p-4 md:p-6 glass-card bg-white/5 border border-white/10 rounded-2xl text-center shadow-3xl rotate-x-20">
               <div className="w-full h-1 bg-slate-700 rounded-full mb-3 relative overflow-hidden">
                  <div className="absolute left-1/4 right-1/4 h-full bg-blue-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
               </div>
@@ -96,9 +96,9 @@ export const Visual3D: React.FC<Visual3DProps> = ({ type }) => {
     case 'formula-machine':
       return (
         <div className={containerClass}>
-           <div className="p-10 bg-slate-900 border border-white/5 rounded-[40px] shadow-3xl relative">
-              <div className="text-[9px] font-black text-blue-500 tracking-[0.5em] mb-6 uppercase opacity-50">Point Estimator</div>
-              <div className="text-4xl font-serif text-white mb-6">Σx / n</div>
+            <div className="p-6 md:p-10 bg-slate-900 border border-white/5 rounded-[30px] md:rounded-[40px] shadow-3xl relative w-full max-w-[350px]">
+               <div className="text-[8px] md:text-[9px] font-black text-blue-500 tracking-[0.5em] mb-4 md:mb-6 uppercase opacity-50">Point Estimator</div>
+               <div className="text-2xl md:text-4xl font-serif text-white mb-4 md:mb-6">Σx / n</div>
               <div className="flex gap-4 items-center">
                  <div className="text-slate-500 line-through opacity-50">160, 170, 180</div>
                  <div className="text-blue-400 font-black animate-pulse">→</div>
